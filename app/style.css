@@ -1,0 +1,19 @@
+
+*{box-sizing:border-box} body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#0b1f3a;color:#fff}
+.wrap{max-width:640px;margin:0 auto;padding:20px 16px 48px}
+.badge{background:#c9a227;color:#0b1f3a;font-weight:bold;padding:4px 12px;border-radius:999px;font-size:.8rem}
+h1{font-size:1.9rem;margin:.4em 0 .2em} .sub{color:#cfd8e6}
+.stats{display:flex;gap:10px;margin:18px 0} .stat{flex:1;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);border-radius:14px;padding:14px;text-align:center}
+.stat b{font-size:1.6rem;color:#c9a227;display:block} .stat span{font-size:.8rem;color:#cfd8e6}
+.card{background:#fff;color:#1c2430;border-radius:16px;padding:20px;margin:14px 0}
+.card h2{color:#0b1f3a;margin:.1em 0} .foco{color:#555;font-style:italic}
+.treino{border:1px solid #e5e0d0;border-radius:12px;padding:14px;margin:10px 0}
+.treino.done{background:#f7f3ea;border-color:#c9a227}
+.treino h3{margin:0 0 6px;color:#0b1f3a} .min{color:#8a6d1a;font-weight:bold;font-size:.85rem}
+button{background:#0b1f3a;color:#fff;border:0;border-radius:10px;padding:12px 18px;font-size:1rem;cursor:pointer;width:100%}
+button.done-btn{background:#c9a227;color:#0b1f3a;font-weight:bold}
+select,input,textarea{width:100%;padding:12px;border:1px solid #ccc;border-radius:10px;font-size:1rem;margin:6px 0 14px}
+label{font-weight:bold;color:#0b1f3a;font-size:.9rem}
+.progress{height:14px;background:rgba(255,255,255,.15);border-radius:999px;overflow:hidden} .bar{height:100%;background:#c9a227;transition:width .4s}
+.small{font-size:.85rem;color:#cfd8e6} .linkbtn{background:none;color:#c9a227;text-decoration:underline;width:auto;padding:6px}
+footer{text-align:center;color:#8fa3bf;font-size:.85rem;margin-top:28px}

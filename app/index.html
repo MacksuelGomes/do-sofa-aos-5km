@@ -1,20 +1,63 @@
-<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Do Sofá aos 5km — App</title><link rel="stylesheet" href="style.css"></head><body><div class="wrap">
-<span class="badge">ASCENSÃO EMPREENDEDORA</span>
-<h1>Do Sofá aos 5km 🏃</h1><p class="sub">8 semanas · 3 treinos por semana · sem morrer no caminho.</p>
-<div class="stats"><div class="stat"><b id="st-feitos">0</b><span>treinos feitos</span></div>
-<div class="stat"><b id="st-streak">0</b><span>sequência 🔥</span></div>
-<div class="stat"><b id="st-semana">1</b><span>semana atual</span></div></div>
-<div class="progress"><div class="bar" id="bar" style="width:0%"></div></div>
-<p class="small" id="pct">0 de 24 treinos (0%)</p>
-<div class="card"><label for="sel-semana">Ver semana</label><select id="sel-semana"></select>
-<h2 id="sem-titulo"></h2><p class="foco" id="sem-foco"></p><div id="treinos"></div></div>
-<div class="card"><h2>Registrar sensação</h2>
-<label for="sensacao">Como foi o último treino?</label>
-<select id="sensacao"><option value="">Escolha…</option><option>Leve, sobrou fôlego</option><option>Cansado, mas completei</option><option>Muito difícil, caminhei mais</option><option>Senti dor (vou observar)</option></select>
-<label for="nota">Vitória ou observação</label><textarea id="nota" rows="2" placeholder="Ex.: corri 5 min sem parar pela primeira vez!"></textarea>
-<button id="salvar-nota">Salvar registro</button><p class="small" id="nota-salva" style="color:#555"></p></div>
-<p class="small">⚠️ Dor no peito, falta de ar intensa ou tontura: pare e procure atendimento. Este app não substitui profissional de saúde.</p>
-<button class="linkbtn" id="reiniciar">Reiniciar plano</button>
-<footer>© 2026 Ascensão Empreendedora</footer></div>
-<script src="data.js"></script><script src="app.js"></script></body></html>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Do Sofá aos 5km — App-guia</title>
+<meta name="description" content="App-guia do plano de 8 semanas: treino de hoje conduzido por intervalos, registro de cada treino e gráficos do seu desenvolvimento.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topo">
+  <div class="container">
+    <p class="marca">Ascensão Empreendedora</p>
+    <h1>Do Sofá aos 5km</h1>
+    <p class="subtitulo">O treinador no bolso: treino de hoje conduzido, registro e gráficos do seu desenvolvimento.</p>
+    <div class="resumo" id="resumo"></div>
+    <div class="progresso"><div class="barra" id="barra"></div></div>
+    <p class="pct" id="pct"></p>
+  </div>
+</header>
+
+<nav class="abas container" aria-label="Seções do app">
+  <button data-aba="hoje" class="ativa">Hoje</button>
+  <button data-aba="plano">Plano 8 semanas</button>
+  <button data-aba="registro">Registro</button>
+  <button data-aba="graficos">Gráficos</button>
+  <button data-aba="forca">Força</button>
+  <button data-aba="guia">Guia</button>
+</nav>
+
+<main class="container">
+  <section id="aba-hoje" class="aba ativa"></section>
+  <section id="aba-plano" class="aba"></section>
+  <section id="aba-registro" class="aba"></section>
+  <section id="aba-graficos" class="aba"></section>
+  <section id="aba-forca" class="aba"></section>
+  <section id="aba-guia" class="aba"></section>
+
+  <p class="aviso-saude"><strong>Pare e procure atendimento</strong> se sentir dor no peito, falta de ar intensa, tontura ou palpitação. Este app é educativo, não substitui profissional de saúde e não promete emagrecimento, tempo ou resultado médico.</p>
+  <footer>© 2026 Ascensão Empreendedora · Do Sofá aos 5km Sem Morrer<br>Seus dados ficam salvos neste aparelho.</footer>
+</main>
+
+<div id="guiado" class="guiado" hidden role="dialog" aria-modal="true" aria-label="Treino guiado">
+  <div class="guiado-inner">
+    <p class="guiado-treino" id="g-treino"></p>
+    <p class="guiado-tipo" id="g-tipo">Aquecimento</p>
+    <p class="guiado-relogio" id="g-relogio">5:00</p>
+    <p class="guiado-proximo" id="g-proximo"></p>
+    <div class="progresso"><div class="barra" id="g-barra"></div></div>
+    <p class="guiado-bloco" id="g-bloco"></p>
+    <div class="guiado-botoes">
+      <button class="btn btn-primario" id="g-pausar">Pausar</button>
+      <button class="btn btn-claro" id="g-pular">Pular para caminhada</button>
+      <button class="btn btn-claro" id="g-encerrar">Encerrar e registrar</button>
+    </div>
+    <p class="guiado-dica">Apito e vibração avisam a troca de bloco — pode guardar o celular no bolso. Ritmo de conversa: se não consegue falar uma frase curta, diminua.</p>
+  </div>
+</div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
